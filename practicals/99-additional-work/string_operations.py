@@ -10,15 +10,18 @@ def does_the_string_contain_spaces(text_input):
 def count_characters_in_string(text_input):
     number = 0
     for char in text_input:
-        if char !=' ':
-        number+=1
+        if char != ' ':
+           number += 1
     return number
-
 
 
 def count_spaces_in_string(text_input):
     counter = 0
+    for char in text_input:
+        if char != ' ':
+           counter += 1
     return counter
+
 
 
 if __name__ == '__main__':
