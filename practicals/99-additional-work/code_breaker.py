@@ -17,12 +17,11 @@ def validate_player_input(selection):
 
     return True
 def get_input():
-while True:
-    player_input = input('Please input a 4 digit code just using the numbers 1->6:')
-    if validate_player_input(player_input):
-        break
+    while True:
+        player_input = input('Please enter a 4 digit code using just the numbers 1->6:')
+        if validate_player_input(player_input):
+            break
     return list(player_input)
-
 
 def get_matched_code_positions(a, b):
     count = 0
