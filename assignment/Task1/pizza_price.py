@@ -12,7 +12,9 @@
      if tuesday:
      pizza_price *=(1-tuesday_discount)
 
-     total_pizza_cost =
+     total_pizza_cost = num_pizzas * pizza_price
+
+
 
 
 
