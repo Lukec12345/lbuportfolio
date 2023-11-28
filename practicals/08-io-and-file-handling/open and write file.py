@@ -1,1 +1,1 @@
-file = open(cusy)
+file = open()
