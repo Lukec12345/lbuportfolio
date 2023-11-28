@@ -6,6 +6,9 @@
      tuesday_discount=0.5
      discount_app=0.25
 
+     if tuesday:
+     pizza_price *=(1-tuesday_discount)
+
 
 
 
