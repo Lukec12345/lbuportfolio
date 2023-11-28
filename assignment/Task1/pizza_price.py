@@ -6,6 +6,7 @@
      tuesday_discount=0.5
      discount_app=0.25
 
+#here *= is used to make sure the discount is added properly as it updates the variable by multiplying its value and resigning it so taking away the tuesday discount it allows it to apply the discount.
      if tuesday:
      pizza_price *=(1-tuesday_discount)
 
