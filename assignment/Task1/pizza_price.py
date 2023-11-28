@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 
  def calculate_pizza_order(num_pizzas,tuesday,deliver_cost,app_discount):
-     pizza_price= 12
+
+     pizza_price= 12                 #hee i created variables for all of the necessary components
      delivery_cost=2.5
      tuesday_discount=0.5
      discount_app=0.25
