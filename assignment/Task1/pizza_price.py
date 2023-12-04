@@ -20,7 +20,7 @@ if __name__ == '__main__':
 
   total_before_discount= total_deliver_cost + total_pizza_cost
 
-if discount_used:
+   if discount_used:
      total_before_discount *= (1 - discount_app)
 
     return total_before_discount
