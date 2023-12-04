@@ -16,7 +16,9 @@
  if deliver_cost and num_pizzas <5:
   total_deliver_cost = deliver_cost
     else:
-  total_delivery_cost=0
+  total_deliver_cost=0
+
+  total_before_discount= total_deliver_cost + total_pizza_cost
 
 
 
