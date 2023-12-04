@@ -32,10 +32,9 @@ deliver_cost = int(input('Is delivery required?'))
 tuesday_discount = int(input('is it tuesday?'))
 discount_app = int(input('Did the customer use the app?'))
 
-total_price= calculate_order_price(num_pizzas,tuesday,deliver_cost,discount_app)
+total_price= calculate_pizza_order(num_pizzas,tuesday,deliver_cost,discount_app)
 
 print(f"\ntotal Price: £ {total_price:.2f}")
-
 
 
 
