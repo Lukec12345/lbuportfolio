@@ -13,6 +13,11 @@
 
      total_pizza_cost = num_pizzas * pizza_price
 
+ if deliver_cost and num_pizzas <5:
+  total_deliver_cost = deliver_cost
+    else:
+  total_delivery_cost=0
+
 
 
 
