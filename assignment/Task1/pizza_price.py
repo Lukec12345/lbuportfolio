@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
+
+if __name__ == '__main__':
+    main()
  def calculate_pizza_order(num_pizzas,tuesday,deliver_cost,discount_app):
      pizza_price= 12
      deliver_cost= 2.5
      tuesday_discount= 0.5
      discount_app= 0.25
-
-     if __name__ == '__main__':
-         main()
 
      if tuesday:
      pizza_price *=(1-tuesday_discount)
