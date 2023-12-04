@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 if __name__ == '__main__':
-    main()
+    main
  def calculate_pizza_order(num_pizzas,tuesday,deliver_cost,discount_app):
      pizza_price= 12
      deliver_cost= 2.5
@@ -25,6 +25,11 @@ if discount_used:
 
     return total_before_discount
 
+def main
+print("BPP Pizza Price Calculator")
+num_pizzas = int(input('How many pizzas ordered?'))
+deliver_cost = int(input('Is delivery required?'))
+tuesday_discount = int(input('is it tuesday?'))
 
 
 
