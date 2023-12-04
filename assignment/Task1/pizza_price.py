@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
  def calculate_pizza_order(num_pizzas,tuesday,deliver_cost,discount_app)
      pizza_price= 12
-     deliver_cost=2.5
-     tuesday_discount=0.5
-     discount_app=0.25
+     deliver_cost= 2.5
+     tuesday_discount= 0.5
+     discount_app= 0.25
 
      if __name__ == '__main__':
          main()
@@ -19,6 +19,8 @@
   total_deliver_cost=0
 
   total_before_discount= total_deliver_cost + total_pizza_cost
+
+if discount_used:
 
 
 
