@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
- def calculate_pizza_order(num_pizzas,tuesday,deliver_cost,discount_app)
+ def calculate_pizza_order(num_pizzas,tuesday,deliver_cost,discount_app):
      pizza_price= 12
      deliver_cost= 2.5
      tuesday_discount= 0.5
