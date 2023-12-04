@@ -2,21 +2,21 @@
 
 if __name__ == '__main__':
     main()
- def calculate_pizza_order(num_pizzas,tuesday,deliver_cost,discount_app):
+ def calculate_pizza_order(num_pizzas, tuesday, deliver_cost, discount_app):
      pizza_price = 12
      deliver_cost = 2.5
      tuesday_discount = 0.5
      discount_app = 0.25
 
      if tuesday:
-     pizza_price *=(1-tuesday_discount)
+     pizza_price *= (1-tuesday_discount)
 
      total_pizza_cost = num_pizzas * pizza_price
 
  if deliver_cost and num_pizzas <5:
-  total_deliver_cost = deliver_cost
+     total_deliver_cost = deliver_cost
     else:
-  total_deliver_cost=0
+  total_deliver_cost = 0
 
   total_before_discount= total_deliver_cost + total_pizza_cost
 
