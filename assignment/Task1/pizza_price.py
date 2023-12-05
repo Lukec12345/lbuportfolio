@@ -26,10 +26,36 @@ def calculate_pizza_order(num_pizzas, tuesday, deliver_cost, discount_app):
 def main():
     print("BPP Pizza Price Calculator")
     print("--------------------------")
-    num_pizzas = int(input('How many pizzas ordered?'))
-    deliver_cost = int(input('Is delivery required? (y for Yes, n for No)'))
-    tuesday_discount = int(input('is it tuesday? (y for Yes, n for No)'))
-    discount_app = int(input('Did the customer use the app? (y for Yes, n for No)'))
+
+    while True:
+        try:
+            num_pizzas = int(input('How many pizzas ordered?'))
+        except ValueError:
+            print('Please enter a Valid number')
+            continue
+
+
+    while True:
+        deliver_cost = input('Is delivery required? y for Yes, n for No:')
+        if deliver_cost.lower() == 'y' or deliver_cost.lower() == 'n':
+            break
+        else:
+            print('Valid input is either Y or N')
+
+    while True:
+        tuesday_discount = input('is it tuesday? y for Yes, n for No:')
+        if tuesday_discount.lower() == 'y' or tuesday_discount.lower() == 'n':
+            break
+        else:
+            print('Valid input is either Y or N')
+
+    while True:
+         discount_app = input('Did the customer use the app? y for Yes, n for No:')
+         if discount_app.lower() == 'y' or discount_app.lower() == 'n':
+            break
+         else:
+            print('Valid input is either Y or N')
+
 
     total_price = calculate_pizza_order(num_pizzas,tuesday_discount,deliver_cost,discount_app)
 
