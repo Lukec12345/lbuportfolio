@@ -32,9 +32,9 @@ def main():
             num_pizzas = int(input('How many pizzas ordered?'))
             if num_pizzas <0:
                 raise ValueError("Please enter a positive integer !")
+            break
         except ValueError as e:
             print(e)
-        break
 
     while True:
         deliver_cost = input('Is delivery required? y for Yes, n for No:')
