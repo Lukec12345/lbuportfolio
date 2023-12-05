@@ -32,7 +32,7 @@ def main():
             num_pizzas = int(input('How many pizzas ordered?'))
         except ValueError:
             print('Please enter a Valid number')
-            continue
+            break
 
 
     while True:
