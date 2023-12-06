@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 
+ #import sys
+ def process_line(s):
+     values = s.split(',')
+     return values [0],values,[1], values[2][:-1]
+
+
+
 if __name__ == '__main__':
-    with open ('cat_shelter_1.txt', 'r') as f:
+    with open('cat_shelter_1.txt', 'r') as f:
+        count=0
         for line in f:
-            print(line)
+            values= process_line(line)
+            if values [0] == 'THEIRS':
+            count += 1
 
-    with open('cat_shelter_2.txt', 'r') as f:
-        for line in f:
-            print(line)
-
-    with open('cat_shelter_3.txt', 'r') as f:
-        for line in f:
-            print(line)
-
- import sys
- def analyse_cat_activity
+        print (f'THEIRS totaled {count}')
