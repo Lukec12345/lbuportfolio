@@ -9,3 +9,4 @@ if __name__ == '__main__':
             values = line.split(',')
 
     print('file processed')
+    print ('$ ./cat_shelter.py shelter_2023-08-26.log')
