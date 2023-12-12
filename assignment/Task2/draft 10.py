@@ -35,9 +35,9 @@ if __name__ == '__main__':
                     total_time_in_house += exit_time - entry_time
                     durations.append(exit_time - entry_time)
 
-            average_duration = sum(durations) // len(durations)
-            longest_duration = max(durations)
-            shortest_duration = min(durations)
+            average = sum(durations) // len(durations)
+            longest = max(durations)
+            shortest= min(durations)
 
             print("Log File Analysis")
             print("==================")
@@ -48,9 +48,9 @@ if __name__ == '__main__':
 
             print(f"Total Time in House: {total_time_in_house // 60} Hours, {total_time_in_house % 60} Minutes")
             print('')
-            print(f"Average Visit Length: {average_duration // 60} Minutes, {average_duration % 60} Seconds")
-            print(f"Longest Visit: {longest_duration // 60} Minutes, {longest_duration % 60} Seconds")
-            print(f"Shortest Visit: {shortest_duration // 60} Minutes, {shortest_duration % 60} Seconds")
+            print(f"Average Visit Length: {average // 60} Minutes, {average % 60} Seconds")
+            print(f"Longest Visit: {longest // 60} Minutes, {longest % 60} Seconds")
+            print(f"Shortest Visit: {shortest // 60} Minutes, {shortest % 60} Seconds")
 
         print('File processed')
 
