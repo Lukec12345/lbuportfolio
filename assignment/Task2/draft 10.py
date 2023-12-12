@@ -1,13 +1,6 @@
 #!/usr/bin/env python3
 import sys
-
-# Define the analyze_log function
 def analyze_log(file_path):
-    # Implement the logic for analyzing the log file here
-    # For example:
-    # with open(file_path, 'r') as f:
-    #     for line in f:
-    #         # Your analysis logic goes here
     pass
 
 if __name__ == '__main__':
@@ -16,7 +9,6 @@ if __name__ == '__main__':
             print("Missing command line argument!")
         else:
             file_path = sys.argv[1]
-            # Call the analyze_log function
             analyze_log(file_path)
 
             count_OURS = 0
@@ -24,10 +16,9 @@ if __name__ == '__main__':
             total_time_in_house = 0
             durations = []
 
-            # Open the file for reading
             with open(file_path, 'r') as f:
                 for line in f:
-                    if line.strip() == 'END':  # Use strip to remove leading/trailing whitespaces
+                    if line.strip() == 'END':
                         break
 
                     parts = line.strip().split(',')
@@ -36,9 +27,9 @@ if __name__ == '__main__':
                     entry_time = int(entry_time)
                     exit_time = int(exit_time)
 
-                    if cat_name == 'THEIRS':  # Use cat_name instead of values[0]
+                    if cat_name == 'THEIRS':
                         count_THEIRS += 1
-                    elif cat_name == 'OURS':  # Use elif to make the conditions exclusive
+                    elif cat_name == 'OURS':
                         count_OURS += 1
 
                     total_time_in_house += exit_time - entry_time
