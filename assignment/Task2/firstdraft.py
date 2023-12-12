@@ -34,9 +34,13 @@ if __name__ == '__main__':
 
         print("Log File Analysis")
         print("==================")
+        print('')
         print(f'Cat Visits: {count_OURS}')
         print(f'Other Cats: {count_THEIRS}')
+        print('')
+
         print(f"Total Time in House: {total_time_in_house // 60} Hours, {total_time_in_house % 60} Minutes")
+        print('')
         print(f"Average Visit Length: {average_duration // 60} Minutes, {average_duration % 60} Seconds")
         print(f"Longest Visit: {longest_duration // 60} Minutes, {longest_duration % 60} Seconds")
         print(f"Shortest Visit: {shortest_duration // 60} Minutes, {shortest_duration % 60} Seconds")
