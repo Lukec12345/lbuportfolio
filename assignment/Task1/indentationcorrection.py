@@ -26,9 +26,9 @@ def calculate_pizza_order(num_pizzas, tuesday, deliver_cost, discount_app):
 def main():
     print("BPP Pizza Price Calculator")
     num_pizzas = int(input('How many pizzas ordered?'))
-    deliver_cost = int(input('Is delivery required? (y for Yes, n for No)'))
-    tuesday_discount = int(input('is it tuesday? (y for Yes, n for No)'))
-    discount_app = int(input('Did the customer use the app? (y for Yes, n for No)'))
+    deliver_cost = int(input('Is delivery required? (0 for Yes, 1 for No)'))
+    tuesday_discount = int(input('Is it tuesday? (0 for Yes, 1 for No)'))
+    discount_app = int(input('Did the customer use the app? (0 for Yes, 1 for No)'))
 
     total_price = calculate_pizza_order(num_pizzas,tuesday_discount,deliver_cost,discount_app)
 
