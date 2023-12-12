@@ -12,9 +12,10 @@ if __name__ == '__main__':
             if values[0] == 'OURS':
                 count_OURS += 1
 
-
-        print(f'ours totaled {count_OURS}')
-        print(f'ours totaled {count_THEIRS}')
+        print("Log File Analysis")
+        print("==================")
+        print(f'Cat Visits: {count_OURS}')
+        print(f'Other Cats: {count_THEIRS}')
 
 
     print('file processed')
