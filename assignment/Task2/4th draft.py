@@ -11,7 +11,7 @@ if __name__ == '__main__':
         for line in f:
             if line in f == 'END':
                 break
-            values = line.split(',')
+            values = line.split(',').
 
     print('file processed')
 
