@@ -1,6 +1,19 @@
 #!/usr/bin/env python3
+def process_line(s):
+    values = s.split(',')
+    return values[0], values, [1], values[2][:-1]
 
 import sys
+
+if __name__ == '__main__':
+    with open('cat_shelter_1.txt', 'r') as f:
+        count = 0
+        for line in f:
+            if line in f == 'END':
+                break
+            values = line.split(',').
+
+    print('file processed')
 
 def analyze_log(file_path):
     try:
@@ -27,6 +40,13 @@ def analyze_log(file_path):
                 total_time_in_house += exit_time - entry_time
                 durations.append(exit_time - entry_time)
             elif cat_name == "THEIRS":
+                count = 0
+                for line in file:
+                    values = process_line(line)
+                    if values[0] == 'THEIRS':
+                        count += 1
+
+                print(f'THEIRS totaled {count}')
                 other_cats += 1
 
         if cat_visits == 0:
