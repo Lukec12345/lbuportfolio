@@ -1,0 +1,11 @@
+
+
+if __name__ == '__main__':
+    with open('cat_shelter_1.txt', 'r') as f:
+        count = 0
+        for line in f:
+            if line in f == 'END':
+                break
+            values = line.split(',')
+
+    print('file processed')

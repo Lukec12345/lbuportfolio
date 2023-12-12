@@ -5,6 +5,16 @@ def process_line(s):
 
 import sys
 
+if __name__ == '__main__':
+    with open('cat_shelter_1.txt', 'r') as f:
+        count = 0
+        for line in f:
+            if line in f == 'END':
+                break
+            values = line.split(',')
+
+    print('file processed')
+
 def analyze_log(file_path):
     try:
         with open(file_path, 'r') as file:
@@ -31,7 +41,7 @@ def analyze_log(file_path):
                 durations.append(exit_time - entry_time)
             elif cat_name == "THEIRS":
                 count = 0
-                for line in f:
+                for line in file:
                     values = process_line(line)
                     if values[0] == 'THEIRS':
                         count += 1
