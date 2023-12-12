@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+def process_line(s):
+    values = s.split(',')
+    return values[0], values, [1], values[2][:-1]
 
 import sys
 
@@ -27,6 +30,13 @@ def analyze_log(file_path):
                 total_time_in_house += exit_time - entry_time
                 durations.append(exit_time - entry_time)
             elif cat_name == "THEIRS":
+                count = 0
+                for line in f:
+                    values = process_line(line)
+                    if values[0] == 'THEIRS':
+                        count += 1
+
+                print(f'THEIRS totaled {count}')
                 other_cats += 1
 
         if cat_visits == 0:
