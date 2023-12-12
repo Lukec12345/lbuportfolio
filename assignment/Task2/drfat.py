@@ -7,8 +7,8 @@ def analyze_cat_activity(cat_shelter_1.txt):
 
         total_entries_correct_cat = 0
         intruding_cats_doused = 0
-        total_time_correct_cat = 0
-        visits_duration_correct_cat = []
+        total_time_right_cat = 0
+        visits_duration_cat = []
         
 
         for line in lines:
@@ -21,26 +21,26 @@ def analyze_cat_activity(cat_shelter_1.txt):
             entry_time = int(entry_time)
             exit_time = int(exit_time)
 
-            if cat_name == 'OURS':
+            if cat_name == 'THEIRS':
                 total_entries_correct_cat += 1
-                total_time_correct_cat += exit_time - entry_time
-                visits_duration_correct_cat.append(exit_time - entry_time)
+                total_time_right_cat += exit_time - entry_time
+                visits_duration_cat.append(exit_time - entry_time)
             else:
                 intruding_cats_doused += 1
 
         if total_entries_correct_cat > 0:
-            average_duration_correct_cat = sum(visits_duration_correct_cat) / total_entries_correct_cat
-            longest_duration_correct_cat = max(visits_duration_correct_cat)
-            shortest_duration_correct_cat = min(visits_duration_correct_cat)
+            average_duration_cat = sum(visits_duration_cat) / total_entries_correct_cat
+            longest_duration_cat = max(visits_duration_cat)
+            shortest_duration_cat = min(visits_duration_cat)
         else:
             average_duration_correct_cat = longest_duration_correct_cat = shortest_duration_correct_cat = 0
 [22:45]
 print(f"Total entries by correct cat: {total_entries_correct_cat}")
         print(f"Number of intruding cats doused: {intruding_cats_doused}")
-        print(f"Total time spent by correct cat: {total_time_correct_cat} minutes")
-        print(f"Average duration of each visit by correct cat: {average_duration_correct_cat} minutes")
-        print(f"Longest visit duration by correct cat: {longest_duration_correct_cat} minutes")
-        print(f"Shortest visit duration by correct cat: {shortest_duration_correct_cat} minutes")
+        print(f"Total time spent by correct cat: {total_time_cat} minutes")
+        print(f"Average duration of each visit by correct cat: {average_duration_cat} minutes")
+        print(f"Longest visit duration by correct cat: {longest_duration_cat} minutes")
+        print(f"Shortest visit duration by correct cat: {shortest_duration_cat} minutes")
 
     except FileNotFoundError:
         print(f"Error: File '{cat_shelter_1.txt}' not found.")
