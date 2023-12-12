@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
+import sys
+
 if __name__ == '__main__':
-    with open('cat_shelter_1.txt', 'r') as f:
+    if len(sys.argv) != 2:
+        print("Missing command line argument!")
+    else:
+        file_path = sys.argv[1]
+        analyze_log(file_path)
         count_OURS = 0
         count_THEIRS=0
         total_time_in_house = 0
@@ -49,6 +55,10 @@ if __name__ == '__main__':
 
 
     print('file processed')
+    except FileNotFoundError:
+        print(f'Cannot open "{file_path}"!'))
+
+
 
 
 
