@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import sys
-def analyze_log(sys.argv[1]):
+def analyze_log(file_path):
     pass
 
 if __name__ == '__main__':
