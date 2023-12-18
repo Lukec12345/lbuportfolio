@@ -1,9 +1,9 @@
 import sys
 
-def analyze_cat_activity('cat_shelter_1.txt'):
+def analyze_cat_activity('shelter_2023-08-25.log'):
     try:
         if __name__ == '__main__':
-            with open('cat_shelter_1.txt', 'r') as f:
+            with open('shelter_2023-08-25.log', 'r') as f:
 
         total_entries_correct_cat = 0
         intruding_cats_doused = 0
@@ -42,7 +42,7 @@ def analyze_cat_activity('cat_shelter_1.txt'):
         print(f"Shortest visit duration by correct cat: {shortest_duration_correct_cat} minutes")
 
     except FileNotFoundError:
-        print(f"Error: File '{'cat_shelter_1.txt'}' not found.")
+        print(f"Error: File '{'shelter_2023-08-25.log'}' not found.")
     except Exception as e:
         print(f"An unexpected error occurred: {e}")
 
@@ -52,4 +52,4 @@ if __name__ == "__main__":
         print("Usage: python analyze_cats.py <file_path>")
     else:
         file_path = sys.argv[1]
-        analyze_cat_activity('cat_shelter_1.txt')
+        analyze_cat_activity('shelter_2023-08-25.log')

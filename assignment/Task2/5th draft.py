@@ -48,5 +48,5 @@ def analyze_log(file_path):
 
 
 if __name__ == "__main__":
-    file_path = 'cat_shelter_1.txt'  # Replace with the actual file path
+    file_path = 'shelter_2023-08-25.log'  # Replace with the actual file path
     analyze_log(file_path)

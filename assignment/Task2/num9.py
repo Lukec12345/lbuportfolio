@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 if __name__ == '__main__':
-    with open('cat_shelter_1.txt', 'r') as f:
+    with open('shelter_2023-08-25.log', 'r') as f:
         count_OURS = 0
         count_THEIRS=0
         total_time_in_house = 0

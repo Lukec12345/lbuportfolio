@@ -3,7 +3,7 @@ import sys
 def analyze_cat_activity(cat_shelter_1.txt):
     try:
         if __name__ == '__main__':
-            with open('cat_shelter_1.txt', 'r') as f:
+            with open('shelter_2023-08-25.log', 'r') as f:
 
         total_entries_correct_cat = 0
         intruding_cats_doused = 0

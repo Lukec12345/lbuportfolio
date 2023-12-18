@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import sys
-def analyze_log(file_path):
+def analyze_log(sys.argv[1]):
     pass
 
 if __name__ == '__main__':
@@ -39,6 +39,8 @@ if __name__ == '__main__':
             longest = max(durations)
             shortest= min(durations)
 
+            print()
+            print('')
             print("Log File Analysis")
             print("==================")
             print('')
@@ -55,4 +57,4 @@ if __name__ == '__main__':
         print('File processed')
 
     except FileNotFoundError:
-        print(f'Cannot open "{file_path}"!')
+        print(f'Cannot open "{sys.argv[1]}"!')
