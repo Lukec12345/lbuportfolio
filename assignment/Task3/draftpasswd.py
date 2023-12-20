@@ -1,4 +1,4 @@
-
+#!/usr/bin/env python3
 from assignment.Task3.draftutils import encrypt_password, read_password_file, find_user, write_password_file
 import sys
 

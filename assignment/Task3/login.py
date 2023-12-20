@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 from assignment.Task3.draftutils import encrypt_password, read_password_file, find_user
 import sys
 
@@ -15,7 +16,7 @@ def login(file_path, username, password):
 
             print(f"DEBUG: Expected Password (Stored): {stored_password}")
 
-            # Strip both the stored and entered passwords
+
             entered_password = password.strip()
             stored_password = stored_password.strip()
 

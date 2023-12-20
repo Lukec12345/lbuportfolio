@@ -1,4 +1,4 @@
-
+#!/usr/bin/env python3
 from assignment.Task3.draftutils import encrypt_password, read_password_file, find_user
 import sys
 
@@ -37,7 +37,7 @@ def login(file_path, username, password):
 if __name__ == "__main__":
     file_path = "passwd.txt"
 
-    # Check if there are enough command-line arguments
+
     if len(sys.argv) != 3:
         print("Usage: python draftlogin.py <username> <password>")
     else:
