@@ -2,6 +2,7 @@
 from utils import encrypt_password, read_password_file, write_password_file, find_user
 
 def add_user(file_path):
+    print("$ ./adduser.py")
     new_username = input("Enter new username: ")
     real_name = input("Enter real name: ")
     password = input("Enter password: ")
