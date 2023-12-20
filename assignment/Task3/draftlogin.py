@@ -15,20 +15,20 @@ def login(file_path, username, password):
         if len(user_data) == 3:
             _, _, encrypted_password = user_data
 
-            print(f"DEBUG: Expected Password (Stored): {encrypted_password}")
+            print(f": Expected Password (Stored): {encrypted_password}")
 
             entered_password_hashed = encrypt_password(password.strip())
 
-            print(f"DEBUG: Entered Password (Stripped): {password.strip()}")
-            print(f"DEBUG: Entered Password (Hashed): {entered_password_hashed}")
+            print(f": Entered Password (Stripped): {password.strip()}")
+            print(f": Entered Password (Hashed): {entered_password_hashed}")
 
             if entered_password_hashed == encrypted_password:
                 print("Access granted.")
             else:
                 print("Access denied. Incorrect password.")
         else:
-            print(f"DEBUG: Invalid User Line Format: {user_line}")
-            print("ERROR: Unable to log in. Invalid user line format.")
+            print(f": Invalid User Line Format: {user_line}")
+            print(": Unable to log in. Invalid user line format.")
     else:
         print("User not found.")
 

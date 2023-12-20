@@ -13,21 +13,21 @@ def login(file_path, username, password):
         if len(user_data) == 3:
             _, _, stored_password = user_data
 
-            print(f"DEBUG: Expected Password (Stored): {stored_password}")
+            print(f": Expected Password (Stored): {stored_password}")
 
 
             entered_password = password.strip()
             stored_password = stored_password.strip()
 
-            print(f"DEBUG: Entered Password (Stripped): {entered_password}")
+            print(f": Entered Password (Stripped): {entered_password}")
 
             if entered_password == stored_password:
                 print("Access granted.")
             else:
                 print("Access denied. Incorrect password.")
         else:
-            print(f"DEBUG: Invalid User Line Format: {user_line}")
-            print("ERROR: Unable to log in. Invalid user line format.")
+            print(f": Invalid User Line Format: {user_line}")
+            print(": Unable to log in. Invalid user line format.")
     else:
         print("User not found.")
 
@@ -36,7 +36,7 @@ if __name__ == "__main__":
 
 
     if len(sys.argv) != 3:
-        print("Usage: python draftlogin.py <username> <password>")
+        print("usage: python draftlogin.py <username> <password>")
     else:
         username = sys.argv[1]
         password = sys.argv[2]

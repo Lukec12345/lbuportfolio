@@ -23,7 +23,7 @@ def login(file_path):
             else:
                 print("Access denied. Incorrect password.")
         else:
-            print("ERROR: Unable to log in. Invalid user line format.")
+            print(": Unable to log in. Invalid user line format.")
     else:
         print("User not found.")
 

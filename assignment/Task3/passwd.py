@@ -18,21 +18,21 @@ def change_password(file_path):
             current_password_stripped = current_password.strip()
             current_encrypted_password = encrypt_password(current_password_stripped)
 
-            print(f": User Line Before Change: {user_line}")
-            print(f": Old Password (Hashed): {encrypted_password}")
-            print(f": Entered Current Password (Stripped): {current_password_stripped}")
-            print(f": Entered Current Password (Hashed): {current_encrypted_password}")
+            print(f" User Line Before Change: {user_line}")
+            print(f" Old Password (Hashed): {encrypted_password}")
+            print(f" Entered Current Password (Stripped): {current_password_stripped}")
+            print(f" Entered Current Password (Hashed): {current_encrypted_password}")
 
             updated_user_line = user_line.replace(encrypted_password, current_encrypted_password)
-            print(f"DEBUG: User Line After Change: {updated_user_line}")
+            print(f" User Line After Change: {updated_user_line}")
 
             lines[lines.index(user_line)] = updated_user_line
             write_password_file(file_path, lines)
 
             print("Password changed.")
         else:
-            print(f": Invalid User Line Format: {user_line}")
-            print(": Unable to change password. Invalid user line format.")
+            print(f"Invalid User Line Format: {user_line}")
+            print("Unable to change password. Invalid user line format.")
     else:
         print("User not found.")
 

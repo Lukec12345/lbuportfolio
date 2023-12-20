@@ -3,8 +3,8 @@ import hashlib
 
 def encrypt_password(password):
     return hashlib.sha256(password.encode()).hexdigest()
-    print(f"DEBUG: Password to Hash: {password}")
-    print(f"DEBUG: Hashed Password: {hashed_password}")
+    print(f"Password to Hash: {password}")
+    print(f"Hashed Password: {hashed_password}")
     return hashed_password
 
 
