@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 from utils import read_password_file, find_user
+import getpass
 
 def login(file_path):
     print("$ ./login.py")

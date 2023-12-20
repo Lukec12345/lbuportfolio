@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 from utils import encrypt_password, read_password_file, find_user, write_password_file
-import sys
 
-def change_password(file_path, username, current_password, new_password):
+def change_password(file_path):
+    username = input("Username: ")
+    current_password = input("Current Password: ")
+    new_password = input("New Password: ")
+
     lines = read_password_file(file_path)
 
     user_line = find_user(username, lines)
 
     if user_line:
         user_data = user_line.split(':')
-
 
         if len(user_data) == 3:
             _, _, encrypted_password = user_data
@@ -20,7 +22,6 @@ def change_password(file_path, username, current_password, new_password):
             print(f"DEBUG: Old Password (Hashed): {encrypted_password}")
             print(f"DEBUG: Entered Current Password (Stripped): {current_password_stripped}")
             print(f"DEBUG: Entered Current Password (Hashed): {current_encrypted_password}")
-
 
             updated_user_line = user_line.replace(encrypted_password, current_encrypted_password)
             print(f"DEBUG: User Line After Change: {updated_user_line}")
@@ -35,15 +36,6 @@ def change_password(file_path, username, current_password, new_password):
     else:
         print("User not found.")
 
-
 if __name__ == "__main__":
     file_path = "passwd.txt"
-
-
-    if len(sys.argv) != 4:
-        print("Usage: python draftpasswd.py <username> <current_password> <new_password>")
-    else:
-        username = sys.argv[1]
-        current_password = sys.argv[2]
-        new_password = sys.argv[3]
-        change_password(file_path, username, current_password, new_password)
+    change_password(file_path)
