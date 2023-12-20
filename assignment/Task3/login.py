@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-from utils import encrypt_password, read_password_file, find_user
-import sys
+from utils import read_password_file, find_user
 
-def login(file_path, username, password):
+def login(file_path):
+    print("$ ./login.py")
+    username = input("User: ")
+    password = input("Password: ")
+
     lines = read_password_file(file_path)
-
     user_line = find_user(username, lines)
 
     if user_line:
@@ -12,32 +14,18 @@ def login(file_path, username, password):
 
         if len(user_data) == 3:
             _, _, stored_password = user_data
-
-            print(f"DEBUG: Expected Password (Stored): {stored_password}")
-
-
             entered_password = password.strip()
             stored_password = stored_password.strip()
-
-            print(f"DEBUG: Entered Password (Stripped): {entered_password}")
 
             if entered_password == stored_password:
                 print("Access granted.")
             else:
                 print("Access denied. Incorrect password.")
         else:
-            print(f"DEBUG: Invalid User Line Format: {user_line}")
             print("ERROR: Unable to log in. Invalid user line format.")
     else:
         print("User not found.")
 
 if __name__ == "__main__":
     file_path = "passwd.txt"
-
-
-    if len(sys.argv) != 3:
-        print("Usage: python draftlogin.py <username> <password>")
-    else:
-        username = sys.argv[1]
-        password = sys.argv[2]
-        login(file_path, username, password)
+    login(file_path)
