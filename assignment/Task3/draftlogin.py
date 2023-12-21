@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
+
 from encryption import encrypt_password, read_password_file, find_user
 import sys
-
 
 def login(file_path, username, password):
     lines = read_password_file(file_path)
