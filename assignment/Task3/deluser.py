@@ -2,6 +2,7 @@
 from utils import read_password_file, write_password_file, find_user
 
 def delete_user(file_path):
+    print("$ ./deluser.py")
     username_to_delete = input("Enter username to delete: ")
 
     lines = read_password_file(file_path)
