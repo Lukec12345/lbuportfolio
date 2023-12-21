@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from utils import read_password_file, write_password_file, find_user
+from encryption import read_password_file, write_password_file, find_user
 
 def delete_user(file_path):
     print("$ ./deluser.py")

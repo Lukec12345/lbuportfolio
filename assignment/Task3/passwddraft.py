@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from utils import encrypt_password, read_password_file, find_user, write_password_file
+from encryption import encrypt_password, read_password_file, find_user, write_password_file
 import sys
 
 def change_password(file_path, username, current_password, new_password):

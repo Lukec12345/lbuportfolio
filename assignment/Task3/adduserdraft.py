@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from utils import encrypt_password, read_password_file, write_password_file, find_user
+from encryption import encrypt_password, read_password_file, write_password_file, find_user
 import sys
 
 def add_user(file_path, new_username, real_name, password):
