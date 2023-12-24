@@ -23,6 +23,8 @@ to any work you have included that is not taken from the sheets on MyBeckett. Wr
 *Explain here how your "Pizza" programs works. Is it complete? Do you know of some bugs or errors? Be honest!
 Write about 100 words.*
 
+The pizza program works and no errors are shown and it seems to count out correctly how many pizzas work.My pizza program works by
+defining all of the main variables and with this using them in strings and if statments to make sure the caluculations to print out properly.Then the use of while loops to handle incorrect answers.
 ## 2. Task 2: The Cat Shelter
 
 *Does this program work correctly? Please confirm if the file name is taken as a command-line argument. IS there
