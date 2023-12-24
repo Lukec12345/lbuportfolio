@@ -29,11 +29,16 @@ defining all of the main variables and with this using them in strings and if st
 
 *Does this program work correctly? Please confirm if the file name is taken as a command-line argument. IS there
 anything else your marker needs to know?*
+The program works but i couldn't get the right command line argument show up at the start of the code but the logs seem to work fine when it's opened with parameters.
 
 ## 3. Task 3: Managing Passwords
 
 *Please indicate how much of this is completed. If it is incomplete, how much has been done? What does the marker
 need to do in order to see how much you have done?*
+
+I tried to get most of it done however i had struggles getting hashlib and hash 256 to work as when the password was hashed it didn't match when it was the correct password.I tried getting a fix for it but i don't know if it works correctly and if the delete user function works properly.
+
+
 
 ## Declaration
 
