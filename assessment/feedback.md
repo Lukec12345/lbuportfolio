@@ -37,6 +37,7 @@ The program works but i couldn't get the right command line argument show up at 
 need to do in order to see how much you have done?*
 
 I tried to get most of it done however i had struggles getting hashlib and hash 256 to work as when the password was hashed it didn't match when it was the correct password.I tried getting a fix for it but i don't know if it works correctly and if the delete user function works properly.
+For external help i watched youtube to try and figure out how to encrypt a password i also used help for trying to get my errors to work.
 
 
 
